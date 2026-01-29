@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2035
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoteriaMexicanaWeb", "LoteriaMexicanaWeb\LoteriaMexicanaWeb.csproj", "{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}.Release|x86.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E05A9C35-864F-4E99-8259-F53BD6178047}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 2
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://evangelion.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = LoteriaMexicanaWeb\\LoteriaMexicanaWeb.csproj
+		SccProjectName1 = LoteriaMexicanaWeb
+		SccLocalPath1 = LoteriaMexicanaWeb
+	EndGlobalSection
+EndGlobal

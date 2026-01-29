@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D866CBD2-AAD1-4DB4-A22B-2E5B50A5A4CE}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LoteriaMexicanaWeb</RootNamespace>
+    <AssemblyName>LoteriaMexicanaWeb</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="itextsharp, Version=5.5.9.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <HintPath>..\packages\iTextSharp.5.5.9\lib\itextsharp.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="NReco.ImageGenerator, Version=1.1.1.0, Culture=neutral, PublicKeyToken=0ef6c878974c90ac, processorArchitecture=MSIL">
+      <HintPath>..\packages\NReco.ImageGenerator.1.1.1\lib\net20\NReco.ImageGenerator.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\LM.mdf" />
+    <Content Include="App_Data\LM_log.ldf">
+      <DependentUpon>LM.mdf</DependentUpon>
+    </Content>
+    <Content Include="Crop.aspx" />
+    <Content Include="HtmlPage1.html" />
+    <Content Include="Imagenes\1.jpg" />
+    <Content Include="Imagenes\10.jpg" />
+    <Content Include="Imagenes\10_1.jpg" />
+    <Content Include="Imagenes\10_2.jpg" />
+    <Content Include="Imagenes\11.jpg" />
+    <Content Include="Imagenes\11_1.jpg" />
+    <Content Include="Imagenes\11_2.jpg" />
+    <Content Include="Imagenes\12.jpg" />
+    <Content Include="Imagenes\12_1.jpg" />
+    <Content Include="Imagenes\12_2.jpg" />
+    <Content Include="Imagenes\13.jpg" />
+    <Content Include="Imagenes\13_1.jpg" />
+    <Content Include="Imagenes\13_2.jpg" />
+    <Content Include="Imagenes\14.jpg" />
+    <Content Include="Imagenes\14_1.jpg" />
+    <Content Include="Imagenes\14_2.jpg" />
+    <Content Include="Imagenes\15.jpg" />
+    <Content Include="Imagenes\15_1.jpg" />
+    <Content Include="Imagenes\15_2.jpg" />
+    <Content Include="Imagenes\16.jpg" />
+    <Content Include="Imagenes\16_1.jpg" />
+    <Content Include="Imagenes\16_2.jpg" />
+    <Content Include="Imagenes\17.jpg" />
+    <Content Include="Imagenes\17_1.jpg" />
+    <Content Include="Imagenes\17_2.jpg" />
+    <Content Include="Imagenes\18.jpg" />
+    <Content Include="Imagenes\18_1.jpg" />
+    <Content Include="Imagenes\18_2.jpg" />
+    <Content Include="Imagenes\19.jpg" />
+    <Content Include="Imagenes\19_1.jpg" />
+    <Content Include="Imagenes\19_2.jpg" />
+    <Content Include="Imagenes\1_1.jpg" />
+    <Content Include="Imagenes\1_2.jpg" />
+    <Content Include="Imagenes\2.jpg" />
+    <Content Include="Imagenes\20.jpg" />
+    <Content Include="Imagenes\20_1.jpg" />
+    <Content Include="Imagenes\20_2.jpg" />
+    <Content Include="Imagenes\21.jpg" />
+    <Content Include="Imagenes\21_1.jpg" />
+    <Content Include="Imagenes\21_2.jpg" />
+    <Content Include="Imagenes\22.jpg" />
+    <Content Include="Imagenes\22_1.jpg" />
+    <Content Include="Imagenes\22_2.jpg" />
+    <Content Include="Imagenes\23.jpg" />
+    <Content Include="Imagenes\23_1.jpg" />
+    <Content Include="Imagenes\23_2.jpg" />
+    <Content Include="Imagenes\24.jpg" />
+    <Content Include="Imagenes\24_1.jpg" />
+    <Content Include="Imagenes\24_2.jpg" />
+    <Content Include="Imagenes\25.jpg" />
+    <Content Include="Imagenes\25_1.jpg" />
+    <Content Include="Imagenes\25_2.jpg" />
+    <Content Include="Imagenes\26.jpg" />
+    <Content Include="Imagenes\26_1.jpg" />
+    <Content Include="Imagenes\26_2.jpg" />
+    <Content Include="Imagenes\27.jpg" />
+    <Content Include="Imagenes\27_1.jpg" />
+    <Content Include="Imagenes\27_2.jpg" />
+    <Content Include="Imagenes\28.jpg" />
+    <Content Include="Imagenes\28_1.jpg" />
+    <Content Include="Imagenes\28_2.jpg" />
+    <Content Include="Imagenes\29.jpg" />
+    <Content Include="Imagenes\29_1.jpg" />
+    <Content Include="Imagenes\29_2.jpg" />
+    <Content Include="Imagenes\2_1.jpg" />
+    <Content Include="Imagenes\2_2.jpg" />
+    <Content Include="Imagenes\3.jpg" />
+    <Content Include="Imagenes\30.jpg" />
+    <Content Include="Imagenes\30_1.jpg" />
+    <Content Include="Imagenes\30_2.jpg" />
+    <Content Include="Imagenes\31.jpg" />
+    <Content Include="Imagenes\31_1.jpg" />
+    <Content Include="Imagenes\31_2.jpg" />
+    <Content Include="Imagenes\32.jpg" />
+    <Content Include="Imagenes\32_1.jpg" />
+    <Content Include="Imagenes\32_2.jpg" />
+    <Content Include="Imagenes\33.jpg" />
+    <Content Include="Imagenes\33_1.jpg" />
+    <Content Include="Imagenes\33_2.jpg" />
+    <Content Include="Imagenes\34.jpg" />
+    <Content Include="Imagenes\34_1.jpg" />
+    <Content Include="Imagenes\34_2.jpg" />
+    <Content Include="Imagenes\35.jpg" />
+    <Content Include="Imagenes\35_1.jpg" />
+    <Content Include="Imagenes\35_2.jpg" />
+    <Content Include="Imagenes\36.jpg" />
+    <Content Include="Imagenes\36_1.jpg" />
+    <Content Include="Imagenes\36_2.jpg" />
+    <Content Include="Imagenes\37.jpg" />
+    <Content Include="Imagenes\37_1.jpg" />
+    <Content Include="Imagenes\37_2.jpg" />
+    <Content Include="Imagenes\38.jpg" />
+    <Content Include="Imagenes\38_1.jpg" />
+    <Content Include="Imagenes\38_2.jpg" />
+    <Content Include="Imagenes\39.jpg" />
+    <Content Include="Imagenes\39_1.jpg" />
+    <Content Include="Imagenes\39_2.jpg" />
+    <Content Include="Imagenes\3_1.jpg" />
+    <Content Include="Imagenes\3_2.jpg" />
+    <Content Include="Imagenes\4.jpg" />
+    <Content Include="Imagenes\40.jpg" />
+    <Content Include="Imagenes\40_1.jpg" />
+    <Content Include="Imagenes\40_2.jpg" />
+    <Content Include="Imagenes\41.jpg" />
+    <Content Include="Imagenes\41_1.jpg" />
+    <Content Include="Imagenes\41_2.jpg" />
+    <Content Include="Imagenes\42.jpg" />
+    <Content Include="Imagenes\42_1.jpg" />
+    <Content Include="Imagenes\42_2.jpg" />
+    <Content Include="Imagenes\43.jpg" />
+    <Content Include="Imagenes\43_1.jpg" />
+    <Content Include="Imagenes\43_2.jpg" />
+    <Content Include="Imagenes\44.jpg" />
+    <Content Include="Imagenes\44_1.jpg" />
+    <Content Include="Imagenes\44_2.jpg" />
+    <Content Include="Imagenes\45.jpg" />
+    <Content Include="Imagenes\45_1.jpg" />
+    <Content Include="Imagenes\45_2.jpg" />
+    <Content Include="Imagenes\46.jpg" />
+    <Content Include="Imagenes\46_1.jpg" />
+    <Content Include="Imagenes\46_2.jpg" />
+    <Content Include="Imagenes\47.jpg" />
+    <Content Include="Imagenes\47_1.jpg" />
+    <Content Include="Imagenes\47_2.jpg" />
+    <Content Include="Imagenes\48.jpg" />
+    <Content Include="Imagenes\48_1.jpg" />
+    <Content Include="Imagenes\48_2.jpg" />
+    <Content Include="Imagenes\49.jpg" />
+    <Content Include="Imagenes\49_1.jpg" />
+    <Content Include="Imagenes\49_2.jpg" />
+    <Content Include="Imagenes\4_1.jpg" />
+    <Content Include="Imagenes\4_2.jpg" />
+    <Content Include="Imagenes\5.jpg" />
+    <Content Include="Imagenes\50.jpg" />
+    <Content Include="Imagenes\50_1.jpg" />
+    <Content Include="Imagenes\50_2.jpg" />
+    <Content Include="Imagenes\51.jpg" />
+    <Content Include="Imagenes\51_1.jpg" />
+    <Content Include="Imagenes\51_2.jpg" />
+    <Content Include="Imagenes\52.jpg" />
+    <Content Include="Imagenes\52_1.jpg" />
+    <Content Include="Imagenes\52_2.jpg" />
+    <Content Include="Imagenes\53.jpg" />
+    <Content Include="Imagenes\53_1.jpg" />
+    <Content Include="Imagenes\53_2.jpg" />
+    <Content Include="Imagenes\54.jpg" />
+    <Content Include="Imagenes\54_1.jpg" />
+    <Content Include="Imagenes\54_2.jpg" />
+    <Content Include="Imagenes\5_1.jpg" />
+    <Content Include="Imagenes\5_2.jpg" />
+    <Content Include="Imagenes\6.jpg" />
+    <Content Include="Imagenes\6_1.jpg" />
+    <Content Include="Imagenes\6_2.jpg" />
+    <Content Include="Imagenes\7.jpg" />
+    <Content Include="Imagenes\7_1.jpg" />
+    <Content Include="Imagenes\7_2.jpg" />
+    <Content Include="Imagenes\8.jpg" />
+    <Content Include="Imagenes\8_1.jpg" />
+    <Content Include="Imagenes\8_2.jpg" />
+    <Content Include="Imagenes\9.jpg" />
+    <Content Include="Imagenes\9_1.jpg" />
+    <Content Include="Imagenes\9_2.jpg" />
+    <Content Include="Imagenes\StarWars\1.jpg" />
+    <Content Include="Imagenes\StarWars\10.jpg" />
+    <Content Include="Imagenes\StarWars\11.jpg" />
+    <Content Include="Imagenes\StarWars\12.jpg" />
+    <Content Include="Imagenes\StarWars\13.jpg" />
+    <Content Include="Imagenes\StarWars\14.jpg" />
+    <Content Include="Imagenes\StarWars\15.jpg" />
+    <Content Include="Imagenes\StarWars\16.jpg" />
+    <Content Include="Imagenes\StarWars\17.jpg" />
+    <Content Include="Imagenes\StarWars\18.jpg" />
+    <Content Include="Imagenes\StarWars\19.jpg" />
+    <Content Include="Imagenes\StarWars\2.jpg" />
+    <Content Include="Imagenes\StarWars\20.jpg" />
+    <Content Include="Imagenes\StarWars\21.jpg" />
+    <Content Include="Imagenes\StarWars\22.jpg" />
+    <Content Include="Imagenes\StarWars\23.jpg" />
+    <Content Include="Imagenes\StarWars\24.jpg" />
+    <Content Include="Imagenes\StarWars\25.jpg" />
+    <Content Include="Imagenes\StarWars\26.jpg" />
+    <Content Include="Imagenes\StarWars\27.jpg" />
+    <Content Include="Imagenes\StarWars\28.jpg" />
+    <Content Include="Imagenes\StarWars\29.jpg" />
+    <Content Include="Imagenes\StarWars\3.jpg" />
+    <Content Include="Imagenes\StarWars\30.jpg" />
+    <Content Include="Imagenes\StarWars\31.jpg" />
+    <Content Include="Imagenes\StarWars\32.jpg" />
+    <Content Include="Imagenes\StarWars\33.jpg" />
+    <Content Include="Imagenes\StarWars\34.jpg" />
+    <Content Include="Imagenes\StarWars\35.jpg" />
+    <Content Include="Imagenes\StarWars\36.jpg" />
+    <Content Include="Imagenes\StarWars\37.jpg" />
+    <Content Include="Imagenes\StarWars\38.jpg" />
+    <Content Include="Imagenes\StarWars\39.jpg" />
+    <Content Include="Imagenes\StarWars\4.jpg" />
+    <Content Include="Imagenes\StarWars\40.jpg" />
+    <Content Include="Imagenes\StarWars\41.jpg" />
+    <Content Include="Imagenes\StarWars\42.jpg" />
+    <Content Include="Imagenes\StarWars\43.jpg" />
+    <Content Include="Imagenes\StarWars\44.jpg" />
+    <Content Include="Imagenes\StarWars\45.jpg" />
+    <Content Include="Imagenes\StarWars\46.jpg" />
+    <Content Include="Imagenes\StarWars\47.jpg" />
+    <Content Include="Imagenes\StarWars\48.jpg" />
+    <Content Include="Imagenes\StarWars\49.jpg" />
+    <Content Include="Imagenes\StarWars\5.jpg" />
+    <Content Include="Imagenes\StarWars\50.jpg" />
+    <Content Include="Imagenes\StarWars\51.jpg" />
+    <Content Include="Imagenes\StarWars\52.jpg" />
+    <Content Include="Imagenes\StarWars\53.jpg" />
+    <Content Include="Imagenes\StarWars\54.jpg" />
+    <Content Include="Imagenes\StarWars\6.jpg" />
+    <Content Include="Imagenes\StarWars\7.jpg" />
+    <Content Include="Imagenes\StarWars\8.jpg" />
+    <Content Include="Imagenes\StarWars\9.jpg" />
+    <Content Include="LoteriaMexicana.css" />
+    <Content Include="XMLFile1.xml" />
+    <Content Include="Xml\BarajaMazo.xml" />
+    <Content Include="Default.aspx" />
+    <Content Include="Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.4.1.js" />
+    <Content Include="Scripts\jquery-1.4.1.min.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BarajaMazo.cs" />
+    <Compile Include="CartaPocito.cs" />
+    <Compile Include="Crop.aspx.cs">
+      <DependentUpon>Crop.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Crop.aspx.designer.cs">
+      <DependentUpon>Crop.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DAConexion.cs" />
+    <Compile Include="DAConstantes.cs" />
+    <Compile Include="DAUtileriasSistema.cs" />
+    <Compile Include="Default.aspx.cs">
+      <SubType>ASPXCodeBehind</SubType>
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Extensions.cs" />
+    <Compile Include="Imagen.cs" />
+    <Compile Include="Pocito.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="packages.config" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>2397</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

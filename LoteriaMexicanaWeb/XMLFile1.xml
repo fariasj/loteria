@@ -1,0 +1,212 @@
+﻿<ArrayOfPocito>
+  <Pocito>
+    <ImpPrincipal Id="46" Orden="46" Descripcion="El Sol" />
+    <ImgSuperior Id="23" Orden="23" Descripcion="La Luna" />
+    <ImgInferior Id="35" Orden="35" Descripcion="La Estrella" />
+    <Fila>1</Fila>
+    <Columna>1</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="10" Orden="10" Descripcion="El Árbol" />
+    <ImgSuperior Id="23" Orden="23" Descripcion="La Luna" />
+    <ImgInferior Id="22" Orden="22" Descripcion="La Bota" />
+    <Fila>2</Fila>
+    <Columna>1</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="9" Orden="9" Descripcion="El Barril" />
+    <ImgSuperior Id="23" Orden="23" Descripcion="La Luna" />
+    <ImgInferior Id="6" Orden="6" Descripcion="La Sirena" />
+    <Fila>3</Fila>
+    <Columna>1</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="14" Orden="14" Descripcion="La Muerte" />
+    <ImgSuperior Id="35" Orden="35" Descripcion="La Estrella" />
+    <ImgInferior Id="22" Orden="22" Descripcion="La Bota" />
+    <Fila>4</Fila>
+    <Columna>1</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="36" Orden="36" Descripcion="El Cazo" />
+    <ImgSuperior Id="35" Orden="35" Descripcion="La Estrella" />
+    <ImgInferior Id="6" Orden="6" Descripcion="La Sirena" />
+    <Fila>5</Fila>
+    <Columna>1</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="4" Orden="4" Descripcion="El Catrín" />
+    <ImgSuperior Id="44" Orden="44" Descripcion="El Cantaro" />
+    <ImgInferior Id="5" Orden="5" Descripcion="El Paraguas" />
+    <Fila>1</Fila>
+    <Columna>2</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="41" Orden="41" Descripcion="La Rosa" />
+    <ImgSuperior Id="44" Orden="44" Descripcion="El Cantaro" />
+    <ImgInferior Id="13" Orden="13" Descripcion="El Gorrito" />
+    <Fila>2</Fila>
+    <Columna>2</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="26" Orden="26" Descripcion="El Negrito" />
+    <ImgSuperior Id="44" Orden="44" Descripcion="El Cantaro" />
+    <ImgInferior Id="33" Orden="33" Descripcion="La Araña" />
+    <Fila>3</Fila>
+    <Columna>2</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="28" Orden="28" Descripcion="La Sandia" />
+    <ImgSuperior Id="5" Orden="5" Descripcion="El Paraguas" />
+    <ImgInferior Id="13" Orden="13" Descripcion="El Gorrito" />
+    <Fila>4</Fila>
+    <Columna>2</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="45" Orden="45" Descripcion="El Venado" />
+    <ImgSuperior Id="5" Orden="5" Descripcion="El Paraguas" />
+    <ImgInferior Id="33" Orden="33" Descripcion="La Araña" />
+    <Fila>5</Fila>
+    <Columna>2</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="19" Orden="19" Descripcion="La Garza" />
+    <ImgSuperior Id="1" Orden="1" Descripcion="El Gallo" />
+    <ImgInferior Id="39" Orden="39" Descripcion="El Nopal" />
+    <Fila>1</Fila>
+    <Columna>3</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="48" Orden="48" Descripcion="La Chalupa" />
+    <ImgSuperior Id="1" Orden="1" Descripcion="El Gallo" />
+    <ImgInferior Id="31" Orden="31" Descripcion="Las Jaras" />
+    <Fila>2</Fila>
+    <Columna>3</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="8" Orden="8" Descripcion="La Botella" />
+    <ImgSuperior Id="1" Orden="1" Descripcion="El Gallo" />
+    <ImgInferior Id="15" Orden="15" Descripcion="La Pera" />
+    <Fila>3</Fila>
+    <Columna>3</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="50" Orden="50" Descripcion="El Pescado" />
+    <ImgSuperior Id="39" Orden="39" Descripcion="El Nopal" />
+    <ImgInferior Id="31" Orden="31" Descripcion="Las Jaras" />
+    <Fila>4</Fila>
+    <Columna>3</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="30" Orden="30" Descripcion="El Camarón" />
+    <ImgSuperior Id="39" Orden="39" Descripcion="El Nopal" />
+    <ImgInferior Id="15" Orden="15" Descripcion="La Pera" />
+    <Fila>5</Fila>
+    <Columna>3</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="52" Orden="52" Descripcion="La Maceta" />
+    <ImgSuperior Id="51" Orden="51" Descripcion="La Palma" />
+    <ImgInferior Id="32" Orden="32" Descripcion="El Músico" />
+    <Fila>1</Fila>
+    <Columna>4</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="21" Orden="21" Descripcion="La Mano" />
+    <ImgSuperior Id="51" Orden="51" Descripcion="La Palma" />
+    <ImgInferior Id="34" Orden="34" Descripcion="El Soldado" />
+    <Fila>2</Fila>
+    <Columna>4</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="24" Orden="24" Descripcion="El Cotorro" />
+    <ImgSuperior Id="51" Orden="51" Descripcion="La Palma" />
+    <ImgInferior Id="29" Orden="29" Descripcion="El Tambor" />
+    <Fila>3</Fila>
+    <Columna>4</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="16" Orden="16" Descripcion="La Bandera" />
+    <ImgSuperior Id="32" Orden="32" Descripcion="El Músico" />
+    <ImgInferior Id="34" Orden="34" Descripcion="El Soldado" />
+    <Fila>4</Fila>
+    <Columna>4</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="49" Orden="49" Descripcion="El Pino" />
+    <ImgSuperior Id="32" Orden="32" Descripcion="El Músico" />
+    <ImgInferior Id="29" Orden="29" Descripcion="El Tambor" />
+    <Fila>5</Fila>
+    <Columna>4</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="7" Orden="7" Descripcion="La Escalera" />
+    <ImgSuperior Id="53" Orden="53" Descripcion="El Arpa" />
+    <ImgInferior Id="17" Orden="17" Descripcion="El Bandolón" />
+    <Fila>1</Fila>
+    <Columna>5</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="20" Orden="20" Descripcion="El Pàjaro" />
+    <ImgSuperior Id="53" Orden="53" Descripcion="El Arpa" />
+    <ImgInferior Id="3" Orden="3" Descripcion="La Dama" />
+    <Fila>2</Fila>
+    <Columna>5</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="25" Orden="25" Descripcion="El Borracho" />
+    <ImgSuperior Id="53" Orden="53" Descripcion="El Arpa" />
+    <ImgInferior Id="43" Orden="43" Descripcion="La Campana" />
+    <Fila>3</Fila>
+    <Columna>5</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="11" Orden="11" Descripcion="El Melón" />
+    <ImgSuperior Id="17" Orden="17" Descripcion="El Bandolón" />
+    <ImgInferior Id="3" Orden="3" Descripcion="La Dama" />
+    <Fila>4</Fila>
+    <Columna>5</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="12" Orden="12" Descripcion="El Valiente" />
+    <ImgSuperior Id="17" Orden="17" Descripcion="El Bandolón" />
+    <ImgInferior Id="43" Orden="43" Descripcion="La Campana" />
+    <Fila>5</Fila>
+    <Columna>5</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="27" Orden="27" Descripcion="El Corazón" />
+    <ImgSuperior Id="40" Orden="40" Descripcion="El Alacrán" />
+    <ImgInferior Id="47" Orden="47" Descripcion="La Corona" />
+    <Fila>1</Fila>
+    <Columna>6</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="37" Orden="37" Descripcion="El Mundo" />
+    <ImgSuperior Id="40" Orden="40" Descripcion="El Alacrán" />
+    <ImgInferior Id="2" Orden="2" Descripcion="El Diablito" />
+    <Fila>2</Fila>
+    <Columna>6</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="18" Orden="18" Descripcion="El Violin" />
+    <ImgSuperior Id="40" Orden="40" Descripcion="El Alacrán" />
+    <ImgInferior Id="54" Orden="54" Descripcion="La Rana" />
+    <Fila>3</Fila>
+    <Columna>6</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="42" Orden="42" Descripcion="La Calavera" />
+    <ImgSuperior Id="47" Orden="47" Descripcion="La Corona" />
+    <ImgInferior Id="2" Orden="2" Descripcion="El Diablito" />
+    <Fila>4</Fila>
+    <Columna>6</Columna>
+  </Pocito>
+  <Pocito>
+    <ImpPrincipal Id="38" Orden="38" Descripcion="El Apache" />
+    <ImgSuperior Id="47" Orden="47" Descripcion="La Corona" />
+    <ImgInferior Id="54" Orden="54" Descripcion="La Rana" />
+    <Fila>5</Fila>
+    <Columna>6</Columna>
+  </Pocito>
+</ArrayOfPocito>
